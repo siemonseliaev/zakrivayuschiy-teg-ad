@@ -83,14 +83,15 @@
 
 .card__image-wrapper {
   position: relative;
-  border-block: 2px solid var(--accent-color);
   overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border-block: 2px solid var(--accent-color);
 }
 
 .card__image {
   display: block;
   inline-size: 100%;
-  aspect-ratio: 1 / 1;
+  block-size: 100%;
   object-fit: cover;
   object-position: center;
 }
@@ -228,11 +229,11 @@
 
 /* Фильтры изображений */
 .filter-grayscale {
-  filter: grayscale(0.8);
+  filter: grayscale(0.7);
 }
 
 .filter-saturate {
-  filter: saturate(280%);
+  filter: saturate(2.5);
 }
 
 .filter-hue-rotate {
@@ -244,15 +245,15 @@
 }
 
 .filter-sepia {
-  filter: sepia(80%);
+  filter: sepia(0.8);
 }
 
 .filter-blur {
-  filter: blur(8px);
+  filter: blur(4px);
 }
 
 .filter-multi {
-  filter: hue-rotate(90deg) contrast(120%) brightness(90%);
+  filter: contrast(1.2) brightness(0.9) saturate(1.4);
 }
 
 /* Модальное окно */
