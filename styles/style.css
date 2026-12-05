@@ -68,6 +68,10 @@
   inline-size: 100%;
 }
 
+.cards-list__item:first-child .card__image {
+  object-position: 85% center;
+}
+
 .card {
   background-color: var(--bg-color);
   border: 2px solid var(--accent-color);
@@ -85,11 +89,11 @@
   position: relative;
   overflow: hidden;
   aspect-ratio: 1 / 1;
-  border-block: 2px solid var(--accent-color);
 }
 
 .card__image {
   display: block;
+  max-inline-size: 100%;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;

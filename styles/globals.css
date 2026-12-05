@@ -51,3 +51,8 @@ ol {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
